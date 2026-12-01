@@ -1,6 +1,7 @@
 # Camera
 com.motorola.hardware.camera.postprocess.IPostProcService/default    u:object_r:hal_camera_service:s0
 motorola.hardware.camera.imgtuner.aidl.IImageTuning/default          u:object_r:hal_camera_service:s0
+vendor.arcsoft.hardware.camera.postproc.IPostProcService/default     u:object_r:vendor_hal_arcsoftpp_service:s0
 
 # Face
 com.motorola.hardware.biometric.face.bridge.IFaceBridgeHost/default             u:object_r:hal_face_service:s0
